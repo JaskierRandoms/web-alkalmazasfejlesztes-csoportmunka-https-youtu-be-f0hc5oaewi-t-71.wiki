@@ -1,0 +1,1 @@
+Tuskán Bence && Papp Dani && Zsebeházi Máté 2020.02.13 - Login és Register ,Validáció, Backend és Frontend implementálása.
